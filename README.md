@@ -7,7 +7,7 @@
 
 [![Website](https://img.shields.io/badge/Website-earentir.dev-58A6FF?style=flat-square&logo=firefox&logoColor=white)](https://earentir.dev)
 [![GitHub Followers](https://img.shields.io/github/followers/earentir?style=flat-square&logo=github&color=181717)](https://github.com/earentir)
-[![Repos](https://img.shields.io/badge/Repos-78+-181717?style=flat-square&logo=github)](https://github.com/earentir?tab=repositories)
+[![Repos](https://img.shields.io/badge/Repos-79+-181717?style=flat-square&logo=github)](https://github.com/earentir?tab=repositories)
 [![Total Stars](https://img.shields.io/badge/Total_Stars-205-FFD700?style=flat-square&logo=github&logoColor=white)](https://github.com/earentir?tab=repositories)
 
 </div>
@@ -66,7 +66,7 @@
 
 ## 🚀 Projects by Category
 
-> **78 repositories** across personal projects and the [**Network Plane**](https://github.com/network-plane) ecosystem.
+> **79 repositories** across personal projects and the [**Network Plane**](https://github.com/network-plane) ecosystem.
 
 ### 🌐 Network Stack (network-plane)
 
@@ -220,6 +220,7 @@
   </thead>
   <tbody>
     <tr><td width="25%"><a href="https://github.com/earentir/earsaudiobridge">earsaudiobridge</a></td><td width="75%"></td></tr>
+    <tr><td width="25%"><a href="https://github.com/earentir/updatevscode">updatevscode</a></td><td width="75%">Install and update a portable VS Code tree</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/earentir">earentir</a></td><td width="75%"></td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/homepage">homepage</a></td><td width="75%"></td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/.trunk">.trunk</a></td><td width="75%">Used by Trunk. Learn more at https://docs.trunk.io/check/github-integration</td></tr>
