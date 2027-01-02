@@ -190,7 +190,6 @@
     <tr><td width="25%"><a href="https://github.com/earentir/etbot">etbot</a></td><td width="75%">Ear's Twitch Bot</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/holedivers">holedivers</a></td><td width="75%"></td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/discordmagictime">discordmagictime</a></td><td width="75%">Magic Discord Time (pure JS, no framework)</td></tr>
-    <tr><td width="25%"><a href="https://github.com/earentir/randomstreamscripts">randomstreamscripts</a></td><td width="75%"></td></tr>
   </tbody>
 </table>
 
@@ -201,10 +200,8 @@
     <tr><th width="25%">Repository</th><th width="75%">Description</th></tr>
   </thead>
   <tbody>
-    <tr><td width="25%"><a href="https://github.com/earentir/timeoff">timeoff</a></td><td width="75%"></td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/simplecal">simplecal</a></td><td width="75%"></td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/RailStationHelper">RailStationHelper</a></td><td width="75%"></td></tr>
-    <tr><td width="25%"><a href="https://github.com/earentir/relplanner">relplanner</a></td><td width="75%">def dont use as is, working on ideas, UI is based on timeoff</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/simpleinterestcalculations">simpleinterestcalculations</a></td><td width="75%"></td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/inflation">inflation</a></td><td width="75%">Inflation Calculator</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/internettime">internettime</a></td><td width="75%">Package to convert time to Internet Time (Swatch .beats) and the other way</td></tr>
@@ -237,6 +234,9 @@
     <tr><th width="25%">Repository</th><th width="75%">Description</th></tr>
   </thead>
   <tbody>
+    <tr><td width="25%"><a href="https://github.com/earentir/randomstreamscripts">randomstreamscripts</a></td><td width="75%"></td></tr>
+    <tr><td width="25%"><a href="https://github.com/earentir/timeoff">timeoff</a></td><td width="75%"></td></tr>
+    <tr><td width="25%"><a href="https://github.com/earentir/relplanner">relplanner</a></td><td width="75%">def dont use as is, working on ideas, UI is based on timeoff</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/nightrelcalc">nightrelcalc</a></td><td width="75%">Overtime Calculation for Releases</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/SWInv">SWInv</a></td><td width="75%">Software Inventory</td></tr>
     <tr><td width="25%"><a href="https://github.com/earentir/dhcpconfighelper">dhcpconfighelper</a></td><td width="75%"></td></tr>
